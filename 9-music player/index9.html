@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music Player</title>
+    <link rel="stylesheet" href="style9.css">
+    <link rel="shortcut icon" href="imgs9/logo.png" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"/>
+
+</head>
+<body>
+    <div class="container">
+        <div class="player">
+            <div class="all-elmnts">
+                <nav>
+                    <div class="circle">
+                        <i class="fa-solid fa-angle-left"></i>
+                    </div>
+                    <div class="circle">
+                        <i class="fa-solid fa-bars"></i>
+                    </div>
+                </nav>
+                <img src="imgs9/original-1286-1572995167-2.jpg" class="song-img">
+                <h1>Some Things Never Change</h1>
+                <p>Cast of Frozen 2</p>
+
+                <audio  id="song">
+                    <source src="imgs9/Some-Things-Never-Change.mp3" type="audio/mpeg">
+                </audio>
+                <input type="range" name="audio" id="progress" value="0">
+
+                <div class="controls">
+                    <div><i class="fa-solid fa-backward"></i></div>
+                    <div onclick="playPause()"><i class="fa-solid fa-play" id="ctrl-icon"></i></div>
+                    <div><i class="fa-solid fa-forward"></i></div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="web9.js"></script>
+
+</body>
+</html>
